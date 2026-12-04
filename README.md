@@ -166,4 +166,4 @@ structured outputs, tool use) · Docker · SQLite / Postgres
 
 #### Connect
 
-GitHub [@justinbarrow30](https://github.com/justinbarrow30) · LinkedIn, add your link here
+Portfolio [justinbarrow30.github.io](https://justinbarrow30.github.io/) · GitHub [@justinbarrow30](https://github.com/justinbarrow30) · LinkedIn, add your link here
