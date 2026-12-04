@@ -69,6 +69,25 @@ SQLite memory · Docker.
 
 A full-stack mobile app: React Native / Expo front end, Node.js back end.
 
+#### 🧠 Multi-LLM Startup Venture Council
+**[github.com/justinbarrow30/venture-council →](https://github.com/justinbarrow30/venture-council)**
+
+A red-team system where seven AI agents, each able to run on a different frontier LLM, pressure-test a startup idea and a moderator writes the final decision memo. It has two councils: one for whether the idea is worth pursuing, and one for whether it can be built correctly.
+
+#### 🔎 AgentRadar, log-first AI activity discovery
+**[github.com/justinbarrow30/agent-radar →](https://github.com/justinbarrow30/agent-radar)**
+
+Finds AI agents, LLM calls, and shadow-AI usage from logs a company already collects, with no inline proxy and no agents to install. It attributes activity to workloads and produces a CISO-ready report.
+
+#### 📈 Crypto Research, pre-registered hypothesis tests
+A reproducible research project on BTC and ETH history. Each hypothesis is locked in a registration file before any data is downloaded or any result is seen, and every verdict is published with its uncertainty, including the ones that came back unsupported.
+
+#### 🏘️ U.S. Housing Market Explorer
+A public site for searching a U.S. city, county, ZIP code, metro area, or state and seeing how its home prices have changed. It is built on FHFA House Price Index data and currently in milestone 4 of its plan.
+
+#### 📊 Crypto Agent, a paper-trading and research app
+A local app with a deterministic demo mode, paper trading on live public market data, and a research engine that scores hypotheses in shadow mode. It has no live-trading code path and needs no credentials.
+
 ---
 
 #### Tooling I reach for
