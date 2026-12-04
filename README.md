@@ -70,7 +70,7 @@ SQLite memory · Docker.
 A full-stack mobile app: React Native / Expo front end, Node.js back end.
 
 #### 🧠 Multi-LLM Startup Venture Council, an AI red team for startup ideas
-**[github.com/justinbarrow30/venture-council →](https://github.com/justinbarrow30/venture-council)**
+**Private repo for now.**
 
 Seven AI agents, each with a fixed skeptical role (market, buyer, investor, security, technical realist, and so on), review a startup brief independently. A moderator then synthesizes their conclusions into a decision memo, rather than averaging them.
 
